@@ -1,9 +1,7 @@
-<h1 align="center">MGCNet</h1>
-
-<h2 align="center">
-  Multi-Granularity Collaborative Learning<br>
+<h1 align="center">
+  MGCNet: Multi-Granularity Collaborative Learning<br>
   for Detail-Preserving Camouflaged Object Detection
-</h2>
+</h1>
 
 <p align="center">
   Ye Wang, Sumin Shen, Yanteng Zhang<sup>*</sup>, Yueyuan Zheng,<br>
